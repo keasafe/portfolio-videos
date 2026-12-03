@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>로봇 SW 포트폴리오 · 동작 영상</title>
+<style>
+  :root {
+    --navy: #1B2A41; --ink: #1F2933; --muted: #5F6B7A; --line: #D5DBE3;
+    --bg: #F4F6F9; --card: #FFFFFF; --acc: #E8590C; --accsoft: #FDEDE3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+    line-height: 1.5;
+  }
+  header { background: var(--navy); color: #fff; padding: 28px 16px 24px; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  .kicker { color: var(--acc); font-size: 13px; font-weight: 700; letter-spacing: .08em; margin: 0 0 6px; }
+  h1 { font-size: 24px; margin: 0 0 6px; line-height: 1.3; }
+  header p { margin: 0; color: #C8D2DF; font-size: 14px; }
+  main { padding: 20px 16px 40px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 16px; margin-bottom: 16px;
+  }
+  .head { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 12px; }
+  .num { color: var(--acc); font-weight: 800; font-size: 22px; line-height: 1.1; min-width: 30px; }
+  .title { font-weight: 700; color: var(--navy); font-size: 17px; margin: 0; }
+  .desc { color: var(--muted); font-size: 14px; margin: 2px 0 0; }
+  .award {
+    display: inline-block; background: var(--accsoft); color: var(--acc);
+    font-size: 12px; font-weight: 700; border-radius: 6px; padding: 2px 8px; margin-top: 6px;
+  }
+  video { width: 100%; max-height: 70vh; display: block; background: #000; border-radius: 8px; }
+  footer { color: var(--muted); font-size: 12px; text-align: center; padding: 0 16px 32px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="kicker">PORTFOLIO VIDEOS</p>
+    <h1>로봇 SW 포트폴리오 · 동작 영상</h1>
+    <p>팀 SMART 양팔 로봇 · 모션 플래닝 담당</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card">
+    <div class="head">
+      <div class="num">01</div>
+      <div>
+        <p class="title">2025 동양미래 EXPO</p>
+        <p class="desc">EXPO 전시 중 SMART 돌봄 로봇</p>
+        <span class="award">대상</span>
+      </div>
+    </div>
+    <video controls playsinline preload="metadata" src="videos/01_expo_2025.mp4"></video>
+  </section>
+
+  <section class="card">
+    <div class="head">
+      <div class="num">02</div>
+      <div>
+        <p class="title">2026 MECA KOREA CUP · Gazebo 시뮬레이션</p>
+        <p class="desc">두 팔로 부품 A·B를 집어 조립하는 동작 검증</p>
+      </div>
+    </div>
+    <video controls playsinline preload="metadata" src="videos/02_meca_gazebo.mp4"></video>
+  </section>
+
+  <section class="card">
+    <div class="head">
+      <div class="num">03</div>
+      <div>
+        <p class="title">2026 MECA KOREA CUP · 시연</p>
+        <p class="desc">듀얼암 스마트 조립 시스템</p>
+        <span class="award">스마트제조혁신상</span>
+      </div>
+    </div>
+    <video controls playsinline preload="metadata" src="videos/03_meca_demo.mp4"></video>
+  </section>
+
+  <section class="card">
+    <div class="head">
+      <div class="num">04</div>
+      <div>
+        <p class="title">제26회 한국지능로봇경진대회 · 시연</p>
+        <p class="desc">FabGuard 양팔 로봇</p>
+        <span class="award">장려상</span>
+      </div>
+    </div>
+    <video controls playsinline preload="metadata" src="videos/04_intelligent_robot.mp4"></video>
+  </section>
+</main>
+<footer>영상이 재생되지 않으면 잠시 뒤 다시 시도하거나 Wi-Fi에서 열어 주세요.</footer>
+</body>
+</html>
