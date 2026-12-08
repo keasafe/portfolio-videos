@@ -9,4 +9,4 @@
 | `videos/03_meca_demo.mp4` | 2026 MECA KOREA CUP 시연 (스마트제조혁신상) |
 | `videos/04_intelligent_robot.mp4` | 제26회 한국지능로봇경진대회 시연 (장려상) |
 
-수상 내역 페이지: https://keasafe.github.io/portfolio-videos/awards.html (`awards/`, 다른 수상자 이름과 학번은 가림)
+수상 내역 페이지: https://keasafe.github.io/portfolio-videos/awards.html (`awards/`: 상장 원본 PDF·사진과 화면용 이미지)
